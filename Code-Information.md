@@ -1,4 +1,4 @@
-## This page contains details about our code, such as what each method is for and any conventions we used.
+## Code is explained here
 
 The *landmarks* method is where the main loops are. The gesture detection calculations and gesture outputs are contained in this method.
 
