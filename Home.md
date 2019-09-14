@@ -1,4 +1,4 @@
-Welcome to the MITGUI wiki!
+##Welcome to the MITGUI wiki!
 
 Original authors: Sione Manulea and Joshua Clarke
 
