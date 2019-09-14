@@ -1,4 +1,4 @@
-## Code is explained here
+## The fr.py code is explained here
 
 This page details what each method is for and any conventions we used in our code.
 
