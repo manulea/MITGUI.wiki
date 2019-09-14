@@ -2,16 +2,16 @@
 
 Libraries used:
 
-* import sys 
-* from PyQt5.uic import loadUi
-* from PyQt5 import QtCore, QtWidgets, QtGui
-* from PyQt5.QtWidgets import QApplication, QDialog, QInputDialog, QMainWindow, QCheckBox, QWidget, QPushButton, QLabel, QPlainTextEdit, QMessageBox, QDesktopWidget
-* from PyQt5.QtGui import QIcon, QPalette, QColor, QPixmap, QImage
-* from PyQt5.QtCore import pyqtSlot, Qt, QPoint, QFile, QTextStream
-* from imutils import face_utils
-* from collections import deque
-* import cv2
-* import dlib
-* import win32com.client as comclt
-* import os
-* import json
+* sys - gracefully exiting the program
+* PyQt5.uic (loadUi) - initializing the UI
+* PyQt5 (QtCore, QtWidgets, QtGui) - Qt elements needed
+* PyQt5.QtWidgets (QApplication, QDialog, QInputDialog, QMainWindow, QCheckBox, QWidget, QPushButton, QLabel, QPlainTextEdit, QMessageBox, QDesktopWidget) - UI widgets
+* PyQt5.QtGui (QIcon, QPalette, QColor, QPixmap, QImage) - UI design
+* PyQt5.QtCore (pyqtSlot, Qt, QPoint, QFile, QTextStream) - UI extras
+* imutils (face_utils) - face recogniction
+* collections (deque) - gesture output array
+* cv2 - accessing webcam footage
+* dlib - detecting face
+* win32com.client - sending keystrokes to system
+* os - finding directories and making files
+* json - saving and loading settings
