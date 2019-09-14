@@ -1,5 +1,7 @@
 ## Code is explained here
 
+This page details what each method is for and any conventions we used in our code.
+
 The *landmarks* method is where the main loops are. The gesture detection calculations and gesture outputs are contained in this method.
 
 For gesture recognition array and output:
